@@ -1,9 +1,9 @@
-#🚀 Fundamentals of Programming in C++ – From Basics to Advanced
+# 🚀 Fundamentals of Programming in C++ – From Basics to Advanced
 
 Welcome to this comprehensive C++ programming repository, designed to take you from zero to hero!
 This repository is structured to help learners, students, and developers build a solid foundation in C++, from basic syntax to advanced programming paradigms.
 
-#📘 About This Repository
+# 📘 About This Repository
 
 This repository contains well-structured and progressively organized programs, code snippets, and problem-solving tasks that cover the fundamentals of programming using C++, including:
 ✅ Beginner Concepts (syntax, loops, functions)
@@ -12,13 +12,13 @@ This repository contains well-structured and progressively organized programs, c
 
 📚 Topics Covered
 
-#Level	Concepts Included
+# Level	Concepts Included
 
 🟢 Beginner	Variables, Data Types, Operators, Conditionals, Loops, Functions
 🟡 Intermediate	Arrays, Strings, Pointers, Structures, File I/O, Recursion
 🔵 Advanced	OOP (Classes, Inheritance, Polymorphism, Abstraction, Encapsulation), Templates, STL, Dynamic Memory
 
-#🎯 Objectives
+# 🎯 Objectives
 
 Understand core programming logic using C++
 Strengthen problem-solving skills
@@ -32,7 +32,7 @@ Compiler: GCC / Clang / Visual C++
 IDE: VS Code / Code::Blocks / Dev C++ / CLion
 Version Control: Git & GitHub
 
-#🚀 Getting Started
+# 🚀 Getting Started
 1. Clone the repository:
 
 git clone https://github.com/SaqibKhushal/FOP-Skill-Enhancement-Tasks.git
@@ -43,13 +43,13 @@ g++ yourProgram.cpp -o output
 ./output
 
 
-#📌 Ideal For
+# 📌 Ideal For
 
 🧑‍🎓 Beginners learning to code for the first time
 💻 University students studying C++ programming
 🧠 Self-learners and interview preppers
 🛠 Anyone who wants hands-on practice in structured and OOP-based programming
 
-#📫 Contact:
+# 📫 Contact:
 📩 [saqibkhushalofficial@gmail.com]
 
